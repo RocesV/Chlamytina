@@ -3,7 +3,7 @@
 Chlamytina connects *Chlamydomonas reinhardtii* proteomic or transcriptomic changes with genomic and epigenomic annotations. It prepares gene/protein sets as BED files, runs differential analysis, builds biologically meaningful backgrounds, and tests overlap enrichment against curated Chlamydomonas epigenomic region databases.
 
 <p align="center">
-  <img src="imgs/Workflow_Chlamytina_old.jpg" alt="Chlamytina workflow" />
+  <img src="imgs/Workflow_Chlamytina_new.jpg" alt="Chlamytina workflow" />
 </p>
 
 ## Contents
@@ -612,7 +612,7 @@ Different regionDBs test different biological layers:
 For interpretation of `CS_Chlamytina`, see:
 
 ```bash
-Data/DB/CS_Chlamytina_interpretation/
+Data/DB/CS_Chlamytina_interpretation/Chlamytina_ChromatinStates_Interpretation.pdf
 ```
 
 ### (Q) How do I list the files inside one regionDB?
