@@ -8,7 +8,7 @@ Chlamytina connects *Chlamydomonas reinhardtii* proteomic or transcriptomic chan
 
 ## Citation
 
-<strong>Ana Álvarez*, Víctor Roces*</strong>, Rafał Krela, Iva Mozgová, Mario F. Fraga, Mónica Meijón, Luis Valledor. ChlamytinaTool: An Integrative Epigenomic Platform for Investigating Stress Adaptationin Chlamydomonas reinhardtii. <strong>Plant, Cell & Environmnet</strong> (2026). https://doi.org/10.1111/pce.71094
+<strong>Ana Álvarez*, Víctor Roces*</strong>, Rafał Krela, Iva Mozgová, Mario F. Fraga, Mónica Meijón, Luis Valledor. <em>ChlamytinaTool: An Integrative Epigenomic Platform for Investigating Stress Adaptationin Chlamydomonas reinhardtii</em>. <strong>Plant, Cell & Environment</strong> (2026). https://doi.org/10.1111/pce.71094
 
 ## Contents
 
